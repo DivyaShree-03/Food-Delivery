@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #F3DDC7;
+    color: #24150F;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', sans-serif;
+    color: #24150F;
+  }
+}
+
+/* Warm Cyberpunk Grid Patterns */
+.bg-cyber-grid {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(217, 119, 6, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(217, 119, 6, 0.08) 1px, transparent 1px);
+}
+
+.bg-radial-gradient {
+  background: radial-gradient(circle at 50% 20%, rgba(255, 153, 28, 0.15) 0%, rgba(254, 220, 186, 0.95) 70%);
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FEDCBA;
+}
+::-webkit-scrollbar-thumb {
+  background: #D97706;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FF991C;
+}
+
+/* Custom utility classes */
+.cyber-glow-orange {
+  box-shadow: 0 4px 20px rgba(255, 153, 28, 0.3);
+}
+
+.cyber-card {
+  background-color: #FFF8F0;
+  border: 1px solid #FEDCBA;
+  color: #2A1B13;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.cyber-card:hover {
+  border-color: #FF991C;
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(255, 153, 28, 0.2);
+}
+
+.cyber-card-dark {
+  background-color: #2A1B13;
+  border: 1px solid #38261C;
+  color: #FFF4E6;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
